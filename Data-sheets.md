@@ -4,7 +4,7 @@ Para este proyecto se empleó una diversa cantidad de componentes, desde compone
 
 Se estudiaron los data sheets correspondientes, y se tomaron en consideración algunas características, que se listan a continuación. 
 
-## Sensor para el Detector de sismos MMA1260D-Low G-Z Axis.
+## Sensor para el Detector de sismos: MMA1260D-Low G-Z Axis.
 
 Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el acondicionamiento de la señal, con las siguientes características consideradas: 
 
@@ -48,4 +48,7 @@ Este es un circuito integrado que posee cuatro amplificadores operacionales inde
 _foto_
 _link_
 
-### Componente SN7404-N: 
+### Componente SN7404-6: Circuito integrado de inversores.
+
+Este circuito integrado consta de  seis (6) inversores integrados, se consideró las características del componente para la alimentación de 5V, que es la aportada por el regulador de voltaje.
+
