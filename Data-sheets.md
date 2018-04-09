@@ -52,3 +52,8 @@ _link_
 
 Este circuito integrado consta de  seis (6) inversores integrados, se consideró las características del componente para la alimentación de 5V, que es la aportada por el regulador de voltaje.
 
+* Single Supply Voltage Vcc: Minimum=4,75V, Typically=5V, Maximum=5,25V.
+* High-Level Input Voltage Vih: Minimum=2V.
+* Low-Level Input Voltage Vil: Maximum=0,8V.
+* High-Level Output Current Ioh: Maximum=-0,4mA.
+* Low-Level Output Current Iol: Maximum=8mA. 
