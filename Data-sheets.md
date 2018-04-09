@@ -32,5 +32,20 @@ En este caso, se empleó sólo el sensor sin el circuito integrado correspondien
 
 _link_
 
-## Componente LM324-4: amplificador operacional. 
+### Componente LM324-4: amplificador operacional. 
 
+Este es un circuito integrado que posee cuatro amplificadores operacionales independientes de alta ganancia que puede alimentarse de las dos formas posibles: Single Supply o Dual Supply, según los requerimientos del diseño. kas características tomadas en consideración fueron: 
+
+* Large DC Voltage Gain: 100 dB.
+* Wide Bandwidth (Unity Gain): 1 MHz. 
+* Single Supply: 3V to 32V. 
+* Dual Supply: (+/-)1,5V to (+/-)16V. 
+* Input Offset Voltage (Ta=25°C): Typically=2mV, Maximum=3mV.
+* Input Bias Current: Typically=45nA, Maximum=100nA.
+* Input Offset Current: Typically=5nA, Maximum=30nA.
+* Input Common-Mode Voltage Range: Maximum=(V+)-1,5V.
+
+_foto_
+_link_
+
+### Componente SN7404-N: 
