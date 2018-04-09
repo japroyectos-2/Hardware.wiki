@@ -15,13 +15,13 @@ Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el
       * Supply Voltage VDD: Minimum=4,75V, Typically=5V, Maximum=5,25V.
       * Supply Current IDD: Minimum=1,1mA, Typically=2,2mA, Maximum=3,2mA.
       * Acceleration Range: gfs=1,5g (typically).
-* Output Signal:
-      * Zero G, Voff: Minimum=2,25V, Typically=2,5V, Maximum=2,75V. 
-      * Sensitivity S: Minimum=1140mv/g, Typically=1200mV/g, Maximum=1260mV/g.
-      * Bandwidth Response f(-3dB): Minimum=40Hz, Typically=50Hz, Maximum=60Hz.
-      * Nonlinearity NLout: Minimum=-1,0% FSO, Maximum=+1,0% FSO.
+* Operating Range:
+      1.  Zero G, Voff: Minimum=2,25V, Typically=2,5V, Maximum=2,75V. 
+      2.  Sensitivity S: Minimum=1140mv/g, Typically=1200mV/g, Maximum=1260mV/g.
+      3. Bandwidth Response f(-3dB): Minimum=40Hz, Typically=50Hz, Maximum=60Hz.
+      4. Nonlinearity NLout: Minimum=-1,0% FSO, Maximum=+1,0% FSO.
 * Mechanical Characteristics:
-      * Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
+      Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
 
 foto
 link
