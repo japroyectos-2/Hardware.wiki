@@ -1,8 +1,8 @@
-# Data Sheets de los componentes utilizados.
+# Datasheets de los componentes utilizados.
 
 Para este proyecto se empleó una diversa cantidad de componentes, desde componentes pasivos, amplificadores operacionales, inversores, reguladores de voltaje, hasta los sensores requeridos para el funcionamiento del Anemómetro y del Detector de Sismos, de los que se deben considerar ciertas características o especificaciones para el diseño circuital de proyecto y así asegurar el buen funcionamiento con un margen de seguridad para los componentes. 
 
-Se estudiaron los data sheets correspondientes, y se tomaron en consideración algunas características, que se listan a continuación. 
+Se estudiaron los datasheets correspondientes, y se tomaron en consideración algunas características, que se listan a continuación. 
 
 ## Sensor para el Detector de sismos: MMA1260D-Low G-Z Axis.
 
@@ -23,7 +23,7 @@ Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el
 * **Mechanical Characteristics:**
 * Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
 
-_foto_
+![MMA1260](https://github.com/japroyectos-2/Hardware/blob/master/MMA1260D.JPG)
 
 En el siguiente [enlace](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2008/jvk7_yy244/jvk7_yy244/MMA1260D.pdf) se puede estudiar el datasheet con todas las características de este componente. 
 
@@ -59,3 +59,8 @@ Este circuito integrado consta de  seis (6) inversores integrados, se consideró
 * Low-Level Input Voltage Vil: Maximum=0,8V.
 * High-Level Output Current Ioh: Maximum=-0,4mA.
 * Low-Level Output Current Iol: Maximum=8mA. 
+
+![SN7404-6](https://github.com/japroyectos-2/Hardware/blob/master/SN7404-6.jpg)
+
+En el siguiente [enlace](https://www.ti.com/lit/ds/symlink/sn74ls04.pdf) se encuentra el datasheet correspondiente a dicho inversor integrado. 
+
