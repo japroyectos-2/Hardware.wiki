@@ -64,3 +64,19 @@ Este circuito integrado consta de  seis (6) inversores integrados, se consideró
 
 En el siguiente [enlace](https://www.ti.com/lit/ds/symlink/sn74ls04.pdf) se encuentra el datasheet correspondiente a dicho inversor integrado. 
 
+### Componente LM2940-5: Regulador de voltaje. 
+
+Este componente es un circuito integrado con función de regulador de voltaje positivo, suministrando una caída de 5V a una corriente de 1A, que incluye un circuito de reducción de corriente inactivo, del cuál se tomaron las siguientes consideraciones: 
+
+* Input Voltage Range: 6V to 26V.
+* Dropout Voltage Typically 0,5V al Iotu=1A. 
+* Output Voltage: Minimum=4,75V, Typically=5V, Maximum=5,25V. 
+* Line Regulation: Typically=20mV, Maximum=50mV.
+* Load Regulation: Typically=35mV, Maximum=80mV.
+* Output Impedance: Typically=35mOhms.
+* Quiescent Current: Typically=10mA, Maximum=20mA. 
+
+![LM2940-5](https://github.com/japroyectos-2/Hardware/blob/master/LM2940%20-%205.jpg)
+
+En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm2940c.pdf) se encuentra disponible el datasheet de este componente. 
+
