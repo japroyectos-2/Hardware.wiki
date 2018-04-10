@@ -24,13 +24,14 @@ Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el
 * Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
 
 _foto_
-_link_
+
+En el siguiente [enlace](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2008/jvk7_yy244/jvk7_yy244/MMA1260D.pdf) se puede estudiar el datasheet con todas las características de este componente. 
 
 ## Sensor para el Anemómetro: SRF04. 
 
 En este caso, se empleó sólo el sensor sin el circuito integrado correspondiente al acondicionamiento y la adquisición de la señal, por lo que se procedió a implementar el esquemático correspondiente al datasheet del componente; sin embargo, hubo que hacer diversos cambios para ajustar ciertos parámetros que se muestran en la sección de acondicionamiento y adquisición de esta señal. 
 
-_link_
+En el siguiente [enlace](http://inside.mines.edu/~whoff/courses/EENG383/lab/SRF04%20Technical%20Documentation.pdf) se puede observar el esquemático inicial para el diseño de los circuitos de acondicionamiento y adquisición. 
 
 ### Componente LM324-4: amplificador operacional. 
 
@@ -45,8 +46,9 @@ Este es un circuito integrado que posee cuatro amplificadores operacionales inde
 * Input Offset Current: Typically=5nA, Maximum=30nA.
 * Input Common-Mode Voltage Range: Maximum=(V+)-1,5V.
 
-_foto_
-_link_
+![LM324-4](https://github.com/japroyectos-2/Hardware/blob/master/LM324-4.jpg)
+
+En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm124-n.pdf) se encuentra el datasheet con todas las características correspondientes al componente. 
 
 ### Componente SN7404-6: Circuito integrado de inversores.
 
