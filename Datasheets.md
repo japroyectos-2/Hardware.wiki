@@ -95,4 +95,9 @@ Este componente es un comparador de voltaje de alta velocidad, compatible con ci
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm211.pdf) se pueden estudiar las demás especificaciones de este componente. 
 
-### Componente MAX232: 
+### Componente MAX232: Controlador-Receptor doble. 
+
+
+![MAX232](https://github.com/japroyectos-2/Hardware/blob/master/MAX232.png)
+
+En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/max232.pdf) se encuentra disponible el datasheet de este componente. 
