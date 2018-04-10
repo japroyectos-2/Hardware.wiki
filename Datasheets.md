@@ -82,5 +82,17 @@ En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm2940c.pdf) se encuen
 
 ### Componente LM311: Comparador de voltaje. 
 
-Este componente es un comparador de voltaje de alta velocidad, compatible con circuitos de tipo TTL y MOS, así como permite un amplio rango de voltajes para la alimentación del integrado de modo Single Supply o Dual Supply, para amplificadores operacionales se puede alimentar con (+/-)15V y para sistemas lógicos se puede alimentar con 5V. 
+Este componente es un comparador de voltaje de alta velocidad, compatible con circuitos de tipo TTL y MOS, así como permite un amplio rango de voltajes para la alimentación del integrado de modo Single Supply o Dual Supply, para amplificadores operacionales se puede alimentar con (+/-)15V y para sistemas lógicos se puede alimentar con 5V. Las características consideradas fueron: 
 
+* Supply Voltage: (+/-)18V. 
+* Differential Input Voltage: Maximum=(+/-)30V.
+* Input Voltage: (+/-)15V.
+* Input Offset Voltage: Typically=2mV, Maximum=7,5mV.
+* Input Offset Current: Typically=6nA, Maximum=50nA.
+* Input Bias Current: Typically=100nA, Maximum=250nA.
+
+![LM311](https://github.com/japroyectos-2/Hardware/blob/master/LM311.png)
+
+En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm211.pdf) se pueden estudiar las demás especificaciones de este componente. 
+
+### Componente MAX232: 
