@@ -12,36 +12,30 @@ _Asimismo, el prototipo del hardware consta de un diseño sin partes móviles, e
 
 # Descripción del sistema.
 
-	El diseño mecánico del prototipo consta de la implementación de diversos sensores analógicos y digitales, fijados en un mismo esquema físico pero realizando mediciones de forma independiente del resto. 
-	Para el caso del sistema de medición de la temperatura ambiental, la velocidad y la dirección del viento, se utiliza un sistema con cuatro sensores ultrasónicos (de tipo digital) orientados en dos ejes: Norte-Sur y Este-Oeste. La onda de ultrasonido es una onda acústica de frecuencia imperceptibles por el oído humano, que poseen una dirección de propagación longitudinal, permitiendo emplear las mediciones en función de la propagación de la misma entre un transmisor y un receptor. 
-	Considerando los parámetros:  
-	d: distancia entre los dos sensores ultrasónicos ubicados en el mismo eje (debe ser igual para cada eje) [m]
-	t1 y t2: tiempos de tránsito que tarda la señal de ir de un sensor a otro en el mismo eje [s]
-	VN-S y VE-O: velocidad del viento paralela a cada eje [m/s]
-	T: temperatura del ambiente [K]
-	c: velocidad del sonido [m/s]
-	V: velocidad del viento considerando las componentes de cada eje [m/s]
-	Θ: ángulo de la dirección del viento [°]
+El diseño mecánico del prototipo consta de la implementación de diversos sensores analógicos y digitales, fijados en un mismo esquema físico pero realizando mediciones de forma independiente del resto. 
 
-De modo que, el tiempo de vuelo o de tránsito entre los sensores con viento es relativo, considerando para una dirección y su dirección contraria para cada eje, es decir, se mide para las cuatro direcciones posibles, teniendo que: 
-t1ns=  d/(c + Vns)                 t2ns=  d/(c - Vns)
-t1eo=  d/(c + Veo)                t2eo=  d/(c - Veo)           (1)
-	Así, la velocidad del viento paralela a cada eje está dada por: 
-Vns=  d/2∙(1/t1ns  - 1/t2ns)              Veo=  d/2∙(1/t1eo  - 1/t2eo)            (2)
-	De las cuatro ecuaciones anteriores, se puede reescribir la velocidad del sonido como: 
-cns=  (d (t1ns-t2ns))/(2 ∙ t1ns ∙ t2ns)                   ceo=  (d (t1eo-t2eo))/(2 ∙ t1eo ∙ t2eo)     (3)
-	Por otra parte, la velocidad del sonido y la temperatura del medio tienen la siguiente relación: 
-c=20∙ √T          (4)
+Para el caso del sistema de medición de la temperatura ambiental, la velocidad y la dirección del viento, se utiliza un sistema con cuatro sensores ultrasónicos orientados en dos ejes: Norte-Sur y Este-Oeste. La onda de ultrasonido es una onda acústica de frecuencia imperceptibles por el oído humano, que poseen una dirección de propagación longitudinal, permitiendo emplear las mediciones en función de la propagación de la misma entre un transmisor y un receptor. 
 
-Luego, de las ecuaciones (3) y (4), se obtiene la expresión de temperatura para cada eje: 
-Tns= ((d∙(t1ns+t2ns))/(40 ∙t1ns ∙t2ns))^2        Teo= ((d∙(t1eo+t2eo))/(40 ∙t1eo ∙t2eo))^2      (5)
-De las expresiones (3), las velocidades en cada eje permiten realizar una suma vectorial para determinar la dirección y velocidad total del viento, quedando: 
-V=  √(〖Vns〗^2+〖Veo〗^2 )       (6)
-	A su vez, la temperatura se obtiene mediante el promedio de las temperaturas de cada eje: 
-T=  (Tns+Teo)/2       (7)
-	Finalmente, la dirección del viento se determina mediante:
-θ=  tan^(-1)⁡(Vns/Veo)        (8)
-	
+Considerando los parámetros:  
+* d: distancia entre los dos sensores ultrasónicos ubicados en el mismo eje (debe ser igual para cada eje) [m]
+* t1 y t2: tiempos de tránsito que tarda la señal de ir de un sensor a otro en el mismo eje [s]
+* VN-S y VE-O: velocidad del viento paralela a cada eje [m/s]
+* T: temperatura del ambiente [K]
+* c: velocidad del sonido [m/s]
+* V: velocidad del viento considerando las componentes de cada eje [m/s]
+* Θ: ángulo de la dirección del viento [°]
+
+Se tienen las siguientes expresiones matemáticas empleadas para el procesamiento de las señales de los receptores: 
+(1) Tiempo de vuelo entre los sensores para las cuatro direcciones posibles.
+(2) Velocidad del viento paralela a cada eje. 
+(3) Velocidad del sonido para cada eje. 
+(4) Velocidad del sonido en función de la temperatura. 
+(5) Temperatura para cada eje. 
+(6) Velocidad total de viento. 
+(7) Temperatura ambiental (promedio de cada eje).
+(8) Dirección del viento. 
+
+
 
 	Para el caso de la detección de ondas sísmicas, se usará un acelerómetro analógico, situado en la base del anemómetro ultrasónico que debe estar fijado rígidamente para evitar errores en las mediciones. El acelerómetro actuará como sismógrafo permitiendo la detección de sismos, la intensidad y duración de estos. Asimismo, se definirán ciertas condiciones de dichos parámetros para definir las altas intensidades y generar una señal de alarma. 
 	Este acelerómetro tiene como salida tres voltajes, que representan los ejes de rotación (x, y, z) del acelerómetro cuando es agitado, estos voltajes se pueden relacionar con la posición y así, por medio de las ecuaciones de movimiento pueden lograrse las mediciones que se desean para el detector de ondas sísmicas deseado. 
