@@ -80,3 +80,9 @@ Este componente es un circuito integrado con función de regulador de voltaje po
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm2940c.pdf) se encuentra disponible el datasheet de este componente. 
 
+### Componente LM311: Comparador de voltaje. 
+
+
+
+
+Los dispositivos LM111, LM211 y LM311 son solo comparadores de voltaje de alta velocidad. Estos dispositivos están diseñados para operar desde una amplia gama de voltajes de suministro de energía, incluidos suministros de ± 15 V para amplificadores operacionales y suministros de 5 V para sistemas lógicos. Los niveles de salida son compatibles con la mayoría de los circuitos TTL y MOS. Estos comparadores son capaces de encender lámparas o relés y cambiar voltajes de hasta 50 V a 50 mA. Todas las entradas y salidas se pueden aislar de la tierra del sistema. Las salidas pueden conducir cargas referidas a tierra, VCC + o VCC-.
