@@ -6,12 +6,14 @@ Este circuito permite regular el voltaje positivo que suministra la fuente de po
 
 # Adquisición de señales analógicas. 
 
-
+Este diseño circuital consta de la implementación de un amplificador operacional como un seguidor de voltaje a fin de mantener el mismo voltaje de la entrada positiva, mientras que este sea menor o igual a 5V, si el voltaje se excede de dicho valor el amplificador lo satura, para proteger al DemoQE128. En caso de que la salida del OpAmp sea de 5V, se debe colocar un circuito de un divisor de voltaje de 5V a 3V, para que la señal recibida por el DemoQE128 no sea mayor a 3V.
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Circuitos%20de%20adquisici%C3%B3n%20-%20Anal%C3%B3gico.jpeg)
 
+El circuito estaba diseñado para implementar un diodo Zener de 3,0V, para que funcionara como protección para el DemoQE128, evitando que reciba señales con voltajes mayores a 3,0V; sin emabargo, este generaba una distorsión en la señal, por lo que se decidió quitarlo. 
+
 # Adquisición de señales digitales. 
 
-
+Este circuito, 
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Circuito%20de%20adquisici%C3%B3n%20-%20Digital.jpeg)
