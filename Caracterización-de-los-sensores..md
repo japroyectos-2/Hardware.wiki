@@ -42,3 +42,16 @@ En las siguientes figuras, se muestran las señales obtenidas para una distancia
 
 # Sensor Acelerómetro.
 
+Para realizar la caracterización del sensor acelerómetro, bastó con alimentarlo según sus pines de conexión: alimentación Vcc de 5V y tierra, y se observó la señal resultante mediante el pin de salida. 
+
+Primero, se observó la señal en estado estático, que es una señal AC con un nivel DC de aproximadamente 3,4V como se muestra en la siguiente figura: 
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-Edo.Est%C3%A1tico.jpg)
+
+Luego, el sensor posee un botón que permite observar la señal en su nivel máximo, que corresponde en este caso a una señal AC con nivel DC de aproximadamente 4,6V, como se muestra en la siguiente figura:
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-NivelMax.jpg)
+
+Finalmente, se estudió la respuesta del sensor a los movimientos o alteraciones respecto al eje de rotación Z, se puede observar en la siguiente figura, las variaciones de la amplitud de la señal característica del sensor:
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-Caracterizaci%C3%B3n.jpg)
