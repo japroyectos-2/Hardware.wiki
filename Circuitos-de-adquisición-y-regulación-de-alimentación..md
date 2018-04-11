@@ -14,6 +14,6 @@ El circuito estaba diseñado para implementar un diodo Zener de 3,0V, para que f
 
 # Adquisición de señales digitales. 
 
-Este circuito, 
+Este circuito, consta de la implementación de inversores 
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Circuito%20de%20adquisici%C3%B3n%20-%20Digital.jpeg)
