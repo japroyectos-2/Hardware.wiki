@@ -12,13 +12,13 @@ Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el
 * Unpowered acceleration: gupd=2000g. 
 * Supply Voltage VDD: -0,3V to 7,0V.
 * **Operating Range:**
-* Supply Voltage VDD: Minimum=4,75V, Typically=5V, Maximum=5,25V.
-* Supply Current IDD: Minimum=1,1mA, Typically=2,2mA, Maximum=3,2mA.
-* Acceleration Range: gfs=1,5g (typically).
+* Supply Voltage VDD: Minimum=4,75V, Typical=5V, Maximum=5,25V.
+* Supply Current IDD: Minimum=1,1mA, Typical=2,2mA, Maximum=3,2mA.
+* Acceleration Range: gfs=1,5g (typical).
 * **Output Signal:**
-* Zero G, Voff: Minimum=2,25V, Typically=2,5V, Maximum=2,75V. 
-* Sensitivity S: Minimum=1140mv/g, Typically=1200mV/g, Maximum=1260mV/g.
-* Bandwidth Response f(-3dB): Minimum=40Hz, Typically=50Hz, Maximum=60Hz.
+* Zero G, Voff: Minimum=2,25V, Typical=2,5V, Maximum=2,75V. 
+* Sensitivity S: Minimum=1140mv/g, Typical=1200mV/g, Maximum=1260mV/g.
+* Bandwidth Response f(-3dB): Minimum=40Hz, Typical=50Hz, Maximum=60Hz.
 * Nonlinearity NLout: Minimum=-1,0% FSO, Maximum=+1,0% FSO.
 * **Mechanical Characteristics:**
 * Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
@@ -41,9 +41,9 @@ Este es un circuito integrado que posee cuatro amplificadores operacionales inde
 * Wide Bandwidth (Unity Gain): 1 MHz. 
 * Single Supply: 3V to 32V. 
 * Dual Supply: (+/-)1,5V to (+/-)16V. 
-* Input Offset Voltage (Ta=25°C): Typically=2mV, Maximum=3mV.
-* Input Bias Current: Typically=45nA, Maximum=100nA.
-* Input Offset Current: Typically=5nA, Maximum=30nA.
+* Input Offset Voltage (Ta=25°C): Typical=2mV, Maximum=3mV.
+* Input Bias Current: Typical=45nA, Maximum=100nA.
+* Input Offset Current: Typical=5nA, Maximum=30nA.
 * Input Common-Mode Voltage Range: Maximum=(V+)-1,5V.
 
 ![LM324-4](https://github.com/japroyectos-2/Hardware/blob/master/LM324-4.jpg)
@@ -54,7 +54,7 @@ En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm124-n.pdf) se encuen
 
 Este circuito integrado consta de  seis (6) inversores integrados, se consideró las características del componente para la alimentación de 5V, que es la aportada por el regulador de voltaje.
 
-* Single Supply Voltage Vcc: Minimum=4,75V, Typically=5V, Maximum=5,25V.
+* Single Supply Voltage Vcc: Minimum=4,75V, Typical=5V, Maximum=5,25V.
 * High-Level Input Voltage Vih: Minimum=2V.
 * Low-Level Input Voltage Vil: Maximum=0,8V.
 * High-Level Output Current Ioh: Maximum=-0,4mA.
@@ -69,12 +69,12 @@ En el siguiente [enlace](https://www.ti.com/lit/ds/symlink/sn74ls04.pdf) se encu
 Este componente es un circuito integrado con función de regulador de voltaje positivo, suministrando una caída de 5V a una corriente de 1A, que incluye un circuito de reducción de corriente inactivo, del cuál se tomaron las siguientes consideraciones: 
 
 * Input Voltage Range: 6V to 26V.
-* Dropout Voltage Typically 0,5V al Iotu=1A. 
-* Output Voltage: Minimum=4,75V, Typically=5V, Maximum=5,25V. 
-* Line Regulation: Typically=20mV, Maximum=50mV.
-* Load Regulation: Typically=35mV, Maximum=80mV.
-* Output Impedance: Typically=35mOhms.
-* Quiescent Current: Typically=10mA, Maximum=20mA. 
+* Dropout Voltage Typical 0,5V at Iotu=1A. 
+* Output Voltage: Minimum=4,75V, Typical=5V, Maximum=5,25V. 
+* Line Regulation: Typical=20mV, Maximum=50mV.
+* Load Regulation: Typical=35mV, Maximum=80mV.
+* Output Impedance: Typical=35mOhms.
+* Quiescent Current: Typical=10mA, Maximum=20mA. 
 
 ![LM2940-5](https://github.com/japroyectos-2/Hardware/blob/master/LM2940%20-%205.jpg)
 
@@ -87,16 +87,24 @@ Este componente es un comparador de voltaje de alta velocidad, compatible con ci
 * Supply Voltage: (+/-)18V. 
 * Differential Input Voltage: Maximum=(+/-)30V.
 * Input Voltage: (+/-)15V.
-* Input Offset Voltage: Typically=2mV, Maximum=7,5mV.
-* Input Offset Current: Typically=6nA, Maximum=50nA.
-* Input Bias Current: Typically=100nA, Maximum=250nA.
+* Input Offset Voltage: Typical=2mV, Maximum=7,5mV.
+* Input Offset Current: Typical=6nA, Maximum=50nA.
+* Input Bias Current: Typical=100nA, Maximum=250nA.
 
 ![LM311](https://github.com/japroyectos-2/Hardware/blob/master/LM311.png)
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm211.pdf) se pueden estudiar las demás especificaciones de este componente. 
 
-### Componente MAX232: Controlador-Receptor doble. 
+### Componente MAX232: Controlador-Receptor dual. 
 
+Este circuito integrado es un controlador-receptor dual con un generador de voltaje capacitivo que permite suministrar los niveles de voltaje TIA/EIA-232-F a partir de un único suministro de 5V. Asimismo, cada receptor convierte las entradas TIA/EIA-232-F en niveles de 5V TTL/CMOS, mientras que cada controlador convierte los niveles de entrada TTL/CMOS en niveles TIA/EIA-232-F.
+
+* Typical Threshold: 1,3V.
+* Typical Hysteresis: 0,5V.
+* Input leves: (+/-)30V.
+* Supply Voltage Vcc: Minimum=4,5V, Typical=5V, Maximum=5,5V.
+* High-Level Input Voltage: Minimum=2V.
+* Low-Level Input Voltage: Maximum=0,8V.
 
 ![MAX232](https://github.com/japroyectos-2/Hardware/blob/master/MAX232.png)
 
