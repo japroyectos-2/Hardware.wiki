@@ -23,7 +23,9 @@ Este sensor es un acelerómetro capacitivo de silicona y micromecanizado para el
 * **Mechanical Characteristics:**
 * Transverse Sensivity Vxz,yz: Maximum=5,0% FSO.
 
-![MMA1260](https://github.com/japroyectos-2/Hardware/blob/master/MMA1260D.JPG)
+![MMA1260](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/MMA1260D.JPG)
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/Aceler%C3%B3metro.jpg)
 
 En el siguiente [enlace](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2008/jvk7_yy244/jvk7_yy244/MMA1260D.pdf) se puede estudiar el datasheet con todas las características de este componente. 
 
@@ -46,7 +48,7 @@ Este es un circuito integrado que posee cuatro amplificadores operacionales inde
 * Input Offset Current: Typical=5nA, Maximum=30nA.
 * Input Common-Mode Voltage Range: Maximum=(V+)-1,5V.
 
-![LM324-4](https://github.com/japroyectos-2/Hardware/blob/master/LM324-4.jpg)
+![LM324-4](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/LM324-4.jpg)
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm124-n.pdf) se encuentra el datasheet con todas las características correspondientes al componente. 
 
@@ -60,7 +62,7 @@ Este circuito integrado consta de  seis (6) inversores integrados, se consideró
 * High-Level Output Current Ioh: Maximum=-0,4mA.
 * Low-Level Output Current Iol: Maximum=8mA. 
 
-![SN7404-6](https://github.com/japroyectos-2/Hardware/blob/master/SN7404-6.jpg)
+![SN7404-6](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/SN7404-6.jpg)
 
 En el siguiente [enlace](https://www.ti.com/lit/ds/symlink/sn74ls04.pdf) se encuentra el datasheet correspondiente a dicho inversor integrado. 
 
@@ -76,7 +78,7 @@ Este componente es un circuito integrado con función de regulador de voltaje po
 * Output Impedance: Typical=35mOhms.
 * Quiescent Current: Typical=10mA, Maximum=20mA. 
 
-![LM2940-5](https://github.com/japroyectos-2/Hardware/blob/master/LM2940%20-%205.jpg)
+![LM2940-5](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/LM2940%20-%205.jpg)
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm2940c.pdf) se encuentra disponible el datasheet de este componente. 
 
@@ -91,7 +93,7 @@ Este componente es un comparador de voltaje de alta velocidad, compatible con ci
 * Input Offset Current: Typical=6nA, Maximum=50nA.
 * Input Bias Current: Typical=100nA, Maximum=250nA.
 
-![LM311](https://github.com/japroyectos-2/Hardware/blob/master/LM311.png)
+![LM311](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/LM311.jpg)
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/lm211.pdf) se pueden estudiar las demás especificaciones de este componente. 
 
@@ -106,6 +108,6 @@ Este circuito integrado es un controlador-receptor dual con un generador de volt
 * High-Level Input Voltage: Minimum=2V.
 * Low-Level Input Voltage: Maximum=0,8V.
 
-![MAX232](https://github.com/japroyectos-2/Hardware/blob/master/MAX232.png)
+![MAX232](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Datasheets/MAX232.png)
 
 En el siguiente [enlace](http://www.ti.com/lit/ds/symlink/max232.pdf) se encuentra disponible el datasheet de este componente. 
