@@ -35,13 +35,13 @@ Se tienen las siguientes expresiones matemáticas empleadas para el procesamient
 7. Temperatura ambiental (promedio de cada eje).
 8. Dirección del viento. 
 
-![EcuacionesAnemometro](https://github.com/japroyectos-2/Hardware/blob/master/Ecuaciones%20-%20Anem%C3%B3metro%20Ultras%C3%B3nico.JPG)
+![EcuacionesAnemometro](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Ecuaciones%20-%20Anem%C3%B3metro%20Ultras%C3%B3nico.JPG)
 
 Para el caso de la detección de ondas sísmicas, se usará un acelerómetro analógico de un sólo eje que tiene como salida un voltaje, que representa los cambios en el eje de rotación Z, estos voltajes se pueden relacionar con la posición y así, por medio de las ecuaciones de movimiento pueden lograrse las mediciones que se desean para el detector. 
 
 Siendo las ecuaciones de movimiento mostradas a continuación:
 
-![EcuacionesAcelerometro](https://github.com/japroyectos-2/Hardware/blob/master/Ecuaciones%20-%20Aceler%C3%B3metro.JPG) 
+![EcuacionesAcelerometro](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Ecuaciones%20-%20Aceler%C3%B3metro.JPG) 
 
 Asimismo, cada señal recibida por los sensores pasará por una etapa de acondicionamiento y adquisición, que luego serán digitalizadas y programadas desde la PC gracias al sistema de desarrollo de bajo costo de microcontroladores freescale DEMOQE128, que utiliza un entorno de desarrollo integrado (IDE) llamado “CodeWarrior” en su modo “Processor Expert”, para obtener las mediciones realizadas por los sensores. 
 
