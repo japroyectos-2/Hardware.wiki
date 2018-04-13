@@ -15,6 +15,10 @@ Luego, la señal es procesada por el integrado, que con las dos señales de entr
 **Eje Este-Oeste:**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%20MAX232%20-%201.High%20-%202.Low.jpg)
 
+En la siguiente imagen, se muestra la comparación entre las dos señales de salida del MAX232, la que corresponde al emisor Norte (Channel 1) y la que corresponde al emisor Sur (Channel 2).
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/NS-1.OutMAX232%20-%20EO-2.OutMAX232.ch2.jpg)
+
 # Circuito del sensor receptor. 
 
 Para el receptor, se tiene que la señal recibida en un principio es similar a la mostrada en la caracterización del sensor, es por ello que se intentó reproducir el montaje del esquemático de los canales de acondicionamiento y adquisición mostrados en el datasheet del sensor; sin embargo, hubo que realizar diversos ajustes a las etapas, mostrando el diseño final en la siguiente figura. 
@@ -27,3 +31,32 @@ Primero, se debe pasar la señal por una etapa de amplificación, en el diseño 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.InReceptor%20-%202.AmplificacionReceptor.jpg)
 **Eje Este-Oeste**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.InReceptor%20-%202.AmplificacionReceptor.jpg)
+
+FOTOS REV
+
+Channel 1 - Umbral  Channel 2 – Out Amplificador 		Entradas al comparador NS
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.Umbral%20-%202.AmplificacionReceptor.jpg)
+Channel 1 - Umbral  Channel 2 – Out Amplificador 		Entradas al comparador NS
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.Umbral%20-%202.AmplificacionReceptor.jpg)
+
+Channel 1 – Out MAX232 Channel 2 – Out Comparador 				NS
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.OutMAX232%20-%202.OutComparador.jpg)
+Channel 1- Out MAX232 Channel 2 – Out Comparador 					EO
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.OutMAX232%20-%202.OutComparador.jpg)
+Channel 1 – Out Comparador NS Channel 2 – Out Comparador EO
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/NS-1.OutCompaparador%20-%20EO-2.OutComparador.jpg)
+
+Channel 1 – Out MAX232 Channel 2  Out Adquisicion 						NS
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.OutMAX232%20-%202.OutAdquisicion.jpg)
+Channel 1 – Out MAX232 Channel 2  Out Adquisicion 						EO
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.OutMAX232%20-%202.OutAdquisicion.jpg)
+
+Estas mediciones realizadas fueron sin efecto del viento, una vez que se considera este efecto, las señales del emisor y receptor se adelantan  o se retrasan respecto a la dirección en la que el viento interfiere con la transmisión de las señales. 
+
+Direcciones del viento
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Direcciones%20del%20viento.JPG)
+Efectos del viento NS
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Norte%20-%20Sur.JPG)
+Efectos del viento EO
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Este%20-%20Oeste.JPG)
+
