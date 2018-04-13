@@ -6,7 +6,7 @@ Para realizar la caracterización de los sensores, se realizó el montaje básic
 
 De esta forma, se procedió a medir la salida del MAX232 que corresponde a la entrada del sensor transmisor y la salida del sensor receptor par diversas distancias, obteniendo las mediciones mostradas en la siguiente tabla: 
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Sensores%20Ultrasonido.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Sensores%20Ultrasonido.JPG)
 
 ### Mediciones usando una señal de salida de un generador de funciones.
 
@@ -16,13 +16,13 @@ En las siguientes figuras, se muestran las señales obtenidas para una distancia
 
 **Eje Norte-Sur.**
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20NS%20-%20GF.JPG)
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20NS%20-%20GF.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20NS%20-%20GF.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20NS%20-%20GF.JPG)
 
 **Eje Este-Oeste.**
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20EO%20-%20GF.JPG)
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20EO%20-%20GF.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20EO%20-%20GF.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20EO%20-%20GF.JPG)
 
 ### Mediciones usando una señal PWM generada por el microcontrolador.
 
@@ -32,13 +32,13 @@ En las siguientes figuras, se muestran las señales obtenidas para una distancia
 
 **Eje Norte-Sur.**
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20NS%20-%20DemoQE128.JPG)
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20NS%20-%20DemoQE128.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20NS%20-%20DemoQE128.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20NS%20-%20DemoQE128.JPG)
 
 **Eje Este-Oeste.**
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20EO%20-%20DemoQE128.JPG)
-![](https://github.com/japroyectos-2/Hardware/blob/master/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20EO%20-%20DemoQE128.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2010cm%20EO%20-%20DemoQE128.JPG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Caracterizaci%C3%B3n%20-%20Ultrasonido%2030cm%20EO%20-%20DemoQE128.JPG)
 
 # Sensor Acelerómetro.
 
@@ -46,12 +46,12 @@ Para realizar la caracterización del sensor acelerómetro, bastó con alimentar
 
 Primero, se observó la señal en estado estático, que es una señal AC con un nivel DC de aproximadamente 3,4V como se muestra en la siguiente figura: 
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-Edo.Est%C3%A1tico.jpg)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Aceler%C3%B3metro-Edo.Est%C3%A1tico.jpg)
 
 Luego, el sensor posee un botón que permite observar la señal en su nivel máximo, que corresponde en este caso a una señal AC con nivel DC de aproximadamente 4,6V, como se muestra en la siguiente figura:
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-NivelMax.jpg)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Aceler%C3%B3metro-NivelMax.jpg)
 
 Finalmente, se estudió la respuesta del sensor a los movimientos o alteraciones respecto al eje de rotación Z, se puede observar en la siguiente figura, las variaciones de la amplitud de la señal característica del sensor:
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Aceler%C3%B3metro-Caracterizaci%C3%B3n.jpg)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Caracterizaci%C3%B3n%20de%20los%20sensores/Aceler%C3%B3metro-Caracterizaci%C3%B3n.jpg)
