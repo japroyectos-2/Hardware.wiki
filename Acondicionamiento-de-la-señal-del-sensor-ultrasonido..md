@@ -4,6 +4,10 @@ Para el emisor, se requiere un circuito de acondicionamiento compuesto por el in
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Circuito%20de%20acondicionamiento%20-%20Ultrasonido%20EMISOR.PNG)
 
+En la siguiente figura, se muestra el montaje experimental realizado.
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Montaje%20Circuito%20de%20Acondicionamiento%20del%20Ultrasonido%20Emisor.JPG)
+
 En este caso, se conecta en los pines de entrada del MAX232, 10 y 11, las señales de salida del PWM generado por el microcontrolador, se envía la señal negativa a un pin y al otro la negativa,  respectivamente; como se muestra en las siguientes figuras. 
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%20PWM%20(Demo)%20-%201.High%20-%202.Low.jpg)
@@ -24,6 +28,10 @@ En la siguiente imagen, se muestra la comparación entre las dos señales de sal
 Para el receptor, se tiene que la señal recibida en un principio es similar a la mostrada en la caracterización del sensor, es por ello que se intentó reproducir el montaje del esquemático de los canales de acondicionamiento y adquisición mostrados en el datasheet del sensor; sin embargo, hubo que realizar diversos ajustes a las etapas, mostrando el diseño final en la siguiente figura. 
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Circuito%20de%20acondicionamiento%20-%20Ultrasonido%20RECEPTOR.png)
+
+Cuyo montaje experimental corresponde a la siguiente figura.
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Montaje%20Circuito%20de%20Acondicionamiento%20del%20Ultrasonido%20Receptor.JPG)
 
 Primero, se debe pasar la señal por una etapa de amplificación, en el diseño inicial la etapa de amplificación estaba compuesta por la transición entre dos amplificadores ambos con ganancias de 24; sin embargo, se ajustó el diseño para emplear una sola etapa de ganancia de 16,33, obteniendo el ajuste de la señal mostrado en la siguiente figura, donde el Channel 1 muestra la señal recibida por el sensor receptor y el Channel 2 muestra la señal luego de ser amplificada.
 
