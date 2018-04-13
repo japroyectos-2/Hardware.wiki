@@ -32,31 +32,37 @@ Primero, se debe pasar la señal por una etapa de amplificación, en el diseño 
 **Eje Este-Oeste**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.InReceptor%20-%202.AmplificacionReceptor.jpg)
 
-FOTOS REV
+Luego, debe enviarse la señal a un comparador de nivel alimentado con Dual Supply, los 5V de la alimentación de todo el sistema y los -10V que se obtienen en una de las configuraciones del pin de salida 6 del MAX232 para el acondicionamiento de los emisores. En este caso, la entradas al comparador corresponden a la salida de al etapa de amplificación de la señal recibida y a un umbral de nivel DC ajustado con la configuración del potenciómetro, que permite eliminar todas aquellas señales que recibe el receptor que sean menores a ese umbral, eliminando el ruido. En el esquématico del fabricante, este umbral estaba diseñado con la conexión en serie de una resistencia y un diodo desde una de las salidas del MAX232 hasta la entrada al comparador, pero para mejorar la calidad de la señal y reducir los efectos de distorsión por ruido, se cambió el diseño.
 
-Channel 1 - Umbral  Channel 2 – Out Amplificador 		Entradas al comparador NS
+En la siguiente figura, se muestran ambas entradas al comparador: en el Channel 1 del osciloscopio, el umbral calibrado con el potenciómetro; y en el  Channel 2, la salida de la etapa de amplificación.
+
+**Eje Norte-Sur**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.Umbral%20-%202.AmplificacionReceptor.jpg)
-Channel 1 - Umbral  Channel 2 – Out Amplificador 		Entradas al comparador NS
+
+**Eje Este-Oeste**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.Umbral%20-%202.AmplificacionReceptor.jpg)
 
-Channel 1 – Out MAX232 Channel 2 – Out Comparador 				NS
+En la siguiente figura, se muestra la señal de salida del sensor emisor en el Channel, y la señal de salida del comparador en el Channel 2.
+
+**Eje Norte-Sur**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.OutMAX232%20-%202.OutComparador.jpg)
-Channel 1- Out MAX232 Channel 2 – Out Comparador 					EO
+**Eje Este-Oeste**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.OutMAX232%20-%202.OutComparador.jpg)
-Channel 1 – Out Comparador NS Channel 2 – Out Comparador EO
+
+A continuación, se muestran ambas señales recibidas por los sensores receptores luego de pasar por el canal de acondicionamiento; el Channel 1 corresponde al eje Norte-Sur y el Channel 2 corresponde al eje Este-Oeste.
+
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/NS-1.OutCompaparador%20-%20EO-2.OutComparador.jpg)
 
-Channel 1 – Out MAX232 Channel 2  Out Adquisicion 						NS
+Finalmente, las señales de los sensores receptores se deben pasar por el canal de adquisición para ser enviados al microcontrolador DemoQE128, en este caso, como las salidas del canal de adquisición obtenidas poseían una polaridad negativa, fueron enviadas a las entradas del canal de adquisición digital para invertir las polaridades. En la siguiente figura, se muestra en el Channel 1 la señal de salida del sensor emisor y en el Channel 2 la señal de salida del canal de adquisición digital del sensor receptor.
+**Eje Norte-Sur**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%201.OutMAX232%20-%202.OutAdquisicion.jpg)
-Channel 1 – Out MAX232 Channel 2  Out Adquisicion 						EO
+**Eje Este-Oeste**
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%201.OutMAX232%20-%202.OutAdquisicion.jpg)
 
-Estas mediciones realizadas fueron sin efecto del viento, una vez que se considera este efecto, las señales del emisor y receptor se adelantan  o se retrasan respecto a la dirección en la que el viento interfiere con la transmisión de las señales. 
+Estas mediciones realizadas fueron sin efecto del viento, una vez que se considera este efecto, las señales del emisor y receptor se adelantan o se retrasan respecto a la dirección en la que el viento interfiere con la transmisión de las señales, en la siguiente figura se muestra un diagrama con los efectos que produce el viento sobre la transmisión de la señal respecto a los sensores emisores.
 
-Direcciones del viento
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Direcciones%20del%20viento.JPG)
 Efectos del viento NS
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Norte%20-%20Sur.JPG)
 Efectos del viento EO
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Este%20-%20Oeste.JPG)
-
