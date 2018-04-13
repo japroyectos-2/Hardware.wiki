@@ -8,7 +8,7 @@ En la siguiente figura, se muestra el montaje experimental realizado.
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Montaje%20Circuito%20de%20Acondicionamiento%20del%20Ultrasonido%20Emisor.JPG)
 
-En este caso, se conecta en los pines de entrada del MAX232, 10 y 11, las señales de salida del PWM generado por el microcontrolador, se envía la señal negativa a un pin y al otro la negativa,  respectivamente; como se muestra en las siguientes figuras. 
+En este caso, se conecta en los pines de entrada del MAX232, 10 y 11, las señales de salida del PWM generado por el microcontrolador, se envía la señal negativa a un pin y al otro la positiva,  respectivamente; como se muestra en las siguientes figuras. 
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%20PWM%20(Demo)%20-%201.High%20-%202.Low.jpg)
 
@@ -70,7 +70,11 @@ Finalmente, las señales de los sensores receptores se deben pasar por el canal 
 Estas mediciones realizadas fueron sin efecto del viento, una vez que se considera este efecto, las señales del emisor y receptor se adelantan o se retrasan respecto a la dirección en la que el viento interfiere con la transmisión de las señales, en la siguiente figura se muestra un diagrama con los efectos que produce el viento sobre la transmisión de la señal respecto a los sensores emisores.
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Direcciones%20del%20viento.JPG)
-Efectos del viento NS
+
+Para el caso del eje Norte-Sur, se tiene que el sensor emisor corresponde al Norte, por lo que al incidir el viento con dirección Sur, la señal emitida por el sensor va a tardar menos tiempo en llegar al sensor receptor ubicado en la posición sur, es por ello que se observa en la imagen que la señal recibida llega despalazada hacia la izquierda, es decir, presenta un adelanto temporal. Mientras que si el viento incide en dirección Norte, la señal emitida por el sensor tardaría mas tiempo en llegar al sensore receptor, por lo que la señal presenta un retraso temporal, como se muestra en la imagen.
+
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Norte%20-%20Sur.JPG)
-Efectos del viento EO
+
+Para el caso del eje Este-Oeste, el sensor emisor es el correspondiente al Este, y se presenta el mismo fenómeno que para el caso del eje contrario; es decir, si el viento incide en la misma dirección del sensor emisor, la señal presenta un adelanto temporal, mientras que si incide en dirección contraria al sensor emisor, la señal presenta un retraso temporal. 
+
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Efectos%20del%20viento%20eje%20Este%20-%20Oeste.JPG)
