@@ -51,4 +51,6 @@ Las mediciones serán enviadas por medio de comunicación serial a una aplicaci�
 * Termómetro, que indica la temperatura.
 * Alerta de sismo. 
 
+En este repositorio, se maneja la sección del hardware del proyecto, las implementaciones requeridas para el software se encuentran en el siguiente [enlace](https://github.com/japroyectos-2/software)
+
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Estaci%C3%B3n%20meteorol%C3%B3gica.jpg)
