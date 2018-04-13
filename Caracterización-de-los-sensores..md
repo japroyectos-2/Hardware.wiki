@@ -10,7 +10,7 @@ De esta forma, se procedió a medir la salida del MAX232 que corresponde a la en
 
 ### Mediciones usando una señal de salida de un generador de funciones.
 
-En este caso, se ajustó el generador de funciones para obtener una señal cuadrada de amplitud de aproximadamente 5V y una frecuencia de aproximadamente 40kHz.
+En este caso, se ajustó el generador de funciones para obtener una señal cuadrada de amplitud de aproximadamente 5V y una frecuencia de aproximadamente 40 kHz.
 
 En las siguientes figuras, se muestran las señales obtenidas para una distancia de separación entre los sensores de 10cm y 30cm, respectivamente, para par de sensores correspondientes a cada eje (Norte-Sur y Este-Oeste).
 
@@ -26,7 +26,7 @@ En las siguientes figuras, se muestran las señales obtenidas para una distancia
 
 ### Mediciones usando una señal PWM generada por el microcontrolador.
 
-Por otra parte, se generó una señal PWM con el microcontrolador DemoQE128, ajustando el período a 25useg, que es un equivalente a la frecuencia de 40kHz, y cuyo ancho de los puslos corresponde a 12,5useg. 
+Por otra parte, se generó una señal PWM con el microcontrolador DemoQE128, ajustando el período a 25 useg, que es un equivalente a la frecuencia de 40 kHz, y cuyo ancho de los puslos corresponde a 12,5 useg. 
 
 En las siguientes figuras, se muestran las señales obtenidas para una distancia de separación entre los sensores de 10cm y 30cm, respectivamente, para par de sensores correspondientes a cada eje (Norte-Sur y Este-Oeste).
 
