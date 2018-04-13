@@ -21,4 +21,5 @@ MAX232
 # Circuito del sensor receptor. 
 
 Para el receptor, se tiene que la señal recibida en un principio es similar a la mostrada en la caracterización del sensor, es por ello que se intentó reproducir el montaje del esquemático de los canales de acondicionamiento y adquisición mostrados en el datasheet del sensor; sin embargo, hubo que realizar diversos ajustes a las etapas. 
+
 Primero, se debe pasar la señal por una etapa de amplificación, en el diseño inicial la etapa de amplificación estaba compuesta por la transición entre dos amplificadores ambos con ganancias de 24; sin embargo, se ajustó el diseño para emplear una sola etapa de ganancia de 16,33, obteniendo el ajuste de la señal mostrado en la siguiente figura, donde el Channel 1 muestra la señal recibida por el sensor receptor y el Channel 2 muestra la señal luego de ser amplificada.
