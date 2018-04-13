@@ -1,13 +1,12 @@
 # Circuito del sensor emisor. 
 
-Para el emisor, se requiere un circuito de acondicionamiento compuesto por el integrado MAX232 y sus capacitores de bypass. En este caso, se conecta en los pines de entrada del MAX232, 10 y 11, las señales de salida del PWM generado por el microcontrolador, se envía la señal negativa a un pin y al otro la negativa,  respectivamente; como se muestra en las siguientes figuras. 
+Para el emisor, se requiere un circuito de acondicionamiento compuesto por el integrado MAX232 y sus capacitores de bypass, como se muestra en la figura. 
 
-![](https://github.com/japroyectos-2/Hardware/blob/master/Circuito%20de%20acondicionamiento%20-%20Ultrasonido%20EMISOR.PNG)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Esquem%C3%A1ticos%20de%20los%20circuitos%20implementados/Circuito%20de%20acondicionamiento%20-%20Ultrasonido%20EMISOR.PNG)
 
-**Eje Norte-Sur:**
-![](https://github.com/japroyectos-2/Hardware/blob/master/NS%20-%20PWM%20(Demo)%20-%201.High%20-%202.Low.jpg)
-**Eje Este-Oeste:**
-![](https://github.com/japroyectos-2/Hardware/blob/master/EO%20-%20PWM%20(Demo)%20-%201.High%20-%202.Low.jpg)
+En este caso, se conecta en los pines de entrada del MAX232, 10 y 11, las señales de salida del PWM generado por el microcontrolador, se envía la señal negativa a un pin y al otro la negativa,  respectivamente; como se muestra en las siguientes figuras. 
+
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%20PWM%20(Demo)%20-%201.High%20-%202.Low.jpg)
 
 Luego, la señal es procesada por el integrado, que con las dos señales de entrada cuadrada a la salida genera una señal cuadrada con aumento en amplitud que es enviada directamente a los pines del sensor ultrasonido, dicha señal varía en un rango de 10V a -10V, como se muestra en las siguientes figuras. 
 
