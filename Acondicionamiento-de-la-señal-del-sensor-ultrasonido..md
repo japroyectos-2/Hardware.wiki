@@ -13,9 +13,9 @@ Luego, la señal es procesada por el integrado, que con las dos señales de entr
 MAX232
 
 **Eje Norte-Sur:**
-![](https://github.com/japroyectos-2/Hardware/blob/master/NS%20-%20MAX232%20-%201.High%20-%202.Low.jpg)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Norte%20-%20Sur/NS%20-%20MAX232%20-%201.High%20-%202.Low.jpg)
 **Eje Este-Oeste:**
-![](https://github.com/japroyectos-2/Hardware/blob/master/EO%20-%20MAX232%20-%201.High%20-%202.Low.jpg)
+![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Ultrasonidos%20Eje%20Este-Oeste/EO%20-%20MAX232%20-%201.High%20-%202.Low.jpg)
 
 # Circuito del sensor receptor. 
 
