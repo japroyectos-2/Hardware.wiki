@@ -22,6 +22,6 @@ En este caso, se observa en el Channel 1 del osciloscopio la señal de salida de
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Aceler%C3%B3metro/Acelerometro%20-%201.SalidaSensor%20-%202.Amplificacion.jpg)
 
-Finalemnte, se observa en el Channel 1 la señal luego de pasar por el canal de acondicionamiento de la señal, mientras que en el Channel 2, se muestra la señal luego de pasar por el canal de adquisición analógico, junto que el efecto que produce sobre la señal alguna pertubación en el eje de rotación Z.  
+Finalmente, se observa en el Channel 1 la señal luego de pasar por el canal de acondicionamiento de la señal, mientras que en el Channel 2, se muestra la señal luego de pasar por el canal de adquisición analógico, junto que el efecto que produce sobre la señal alguna pertubación en el eje de rotación Z.  
 
 ![](https://github.com/japroyectos-2/Hardware/blob/master/Im%C3%A1genes/Se%C3%B1ales%20obtenidas%20por%20etapas/Aceler%C3%B3metro/Acelerometro%20-%201.Amplificacion%20-%202.Adquisicion.jpg)
